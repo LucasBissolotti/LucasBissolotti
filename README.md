@@ -1,84 +1,63 @@
-<h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucas+Bissolotti;Full+Stack+Developer;Technology+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
-</h1>
+# Lucas Bissolotti
 
-<h3 align="center"> A passionate developer exploring new technologies and innovative solutions</h3>
+**Full stack developer.** I build web applications with React and TypeScript, and these days I also work on automation and AI solutions with n8n and AI agents.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lucasbissolotti&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
-</p>
+[Email](mailto:lucasssbissolotti@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lucas-bissolotti-069011272/) · [Instagram](https://instagram.com/lucas_bissolotti)
 
----
+## Live demos
 
-## 👨‍💻 About Me
+Three projects you can open and try. They are demonstrations with fictional data, not client work: nothing is really sent or charged, and the interfaces are in Portuguese. All are written in strict TypeScript, with unit, browser and accessibility tests that must pass before each deploy.
 
-<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
+### Appointment booking by chat
 
--  **Currently Learning:** System development, digital accessibility, Flask, databases, web applications, and **Artificial Intelligence**.
-
--  **Working on:** Workflows using N8N MCP server in Claude Code.
-
--  **Graduation Project:** Developing a **Digital Inclusion Platform for People with Disabilities**.
-
--  **Side Projects:** Surf filming with drones, 4K video editing, and AI-powered image analysis.
-
--  **Achievement:** Bronze medal at IFOMAT (IFSUL Mathematics Olympiad)!
-
--  **Fun fact:** I'm passionate about technology, innovation, and extreme sports! 🏄‍♂️
-
----
-
-## 📬 Connect with Me
+Books, reschedules, cancels and confirms appointments without time conflicts, and passes the chat to a person when asked, when it recognizes an urgent message or after failing twice in a row. It is rule-based, with no language model, and the page includes a 58-conversation test that also lists what it gets wrong.
 
 <p align="center">
-  <a href="mailto:lucasssbissolotti@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <a href="https://www.linkedin.com/in/lucas-bissolotti-069011272/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://instagram.com/lucas_bissolotti" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
+  <a href="https://lucasbissolotti.github.io/agenda-zap/"><img src="https://raw.githubusercontent.com/LucasBissolotti/agenda-zap/main/docs/atendimento.png" width="74%" alt="Booking demo on a computer: the chat, the week's appointment book and a log of the actions taken"></a>
+  <a href="https://lucasbissolotti.github.io/agenda-zap/"><img src="https://raw.githubusercontent.com/LucasBissolotti/agenda-zap/main/docs/celular.png" width="21.7%" alt="Booking demo on a phone: a conversation handed to a person after an urgent message"></a>
 </p>
 
----
+**[Open demo](https://lucasbissolotti.github.io/agenda-zap/)** · [Code](https://github.com/LucasBissolotti/agenda-zap) · React, TypeScript, Zod
 
-## 🛠️ Languages & Tools
+### Pix payment reminders from a spreadsheet
+
+Import a CSV file and get today's reminder queue, each message with its payment code for Pix, Brazil's instant payment system. Every notice is recorded before it goes out, so importing the same file again does not send it twice, and a statement file marks off who has paid.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,php,java,c,cpp,cs,html,css,bootstrap,nodejs,django,spring,dotnet,flask,mysql,postgres,firebase,azure,git,github,gitlab,linux,figma,vscode&perline=13" alt="Skills"/>
+  <a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><img src="https://raw.githubusercontent.com/LucasBissolotti/regua-cobranca-pix/main/docs/fila.png" width="74%" alt="Today's reminder queue with days overdue and amounts, next to a message preview with its Pix QR code"></a>
+  <a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><img src="https://raw.githubusercontent.com/LucasBissolotti/regua-cobranca-pix/main/docs/celular.png" width="23.4%" alt="Dashboard on a phone: the open amount split into overdue and upcoming"></a>
 </p>
 
----
+**[Open demo](https://lucasbissolotti.github.io/regua-cobranca-pix/)** · [Code](https://github.com/LucasBissolotti/regua-cobranca-pix) · React, TypeScript, Vite
 
-## 📊 GitHub Stats
+### Online ordering with an admin panel
 
-<table align="center">
-  <tr>
-    <td>
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=lucasbissolotti&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats"/>
-    </td>
-    <td>
-      <img src="https://github-readme-streak-stats-eight.vercel.app?user=lucasbissolotti&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
-    </td>
-  </tr>
+An installable PWA: customers order from a menu on their phone, and the shop gets an order board, product management and a sales report. The demo keeps data in your browser. The PostgreSQL row-level security rules are tested separately, and a test with 200 random orders checks that the TypeScript and SQL price calculations agree.
+
+<p align="center">
+  <a href="https://lucasbissolotti.github.io/pedidos-online-painel/"><img src="https://raw.githubusercontent.com/LucasBissolotti/pedidos-online-painel/main/docs/painel.png" width="74%" alt="Order board with columns for new, in preparation, ready, delivered and canceled orders"></a>
+  <a href="https://lucasbissolotti.github.io/pedidos-online-painel/"><img src="https://raw.githubusercontent.com/LucasBissolotti/pedidos-online-painel/main/docs/celular.png" width="23.1%" alt="A customer on a phone choosing how a burger is cooked and which extras to add"></a>
+</p>
+
+**[Open demo](https://lucasbissolotti.github.io/pedidos-online-painel/)** · [Code](https://github.com/LucasBissolotti/pedidos-online-painel) · Next.js, TypeScript, PostgreSQL
+
+## Graduation project
+
+**AGUIA** is an accessibility plugin for Moodle aimed at people with visual impairments, built with Matheus Bordinhão. It adds font and contrast controls, color-blindness filters, text-to-speech, a magnifier and AI image descriptions.
+
+**[Try it](https://aguia-web.vercel.app/)** · [Code](https://github.com/LucasBissolotti/aguiaplugin) · PHP, JavaScript
+
+## Languages and tools
+
+<table>
+<tr><td><b>Languages</b></td><td>TypeScript, JavaScript, Python, PHP, Java, C#, C, C++, HTML, CSS</td></tr>
+<tr><td><b>Web</b></td><td>React, Next.js, Node.js, Django, Flask, Spring, .NET, Bootstrap</td></tr>
+<tr><td><b>Data and cloud</b></td><td>PostgreSQL, MySQL, Firebase, Azure</td></tr>
+<tr><td><b>Automation and AI</b></td><td>n8n, AI agents</td></tr>
+<tr><td><b>Testing and delivery</b></td><td>Vitest, Playwright, GitHub Actions</td></tr>
+<tr><td><b>Tools</b></td><td>Git, GitHub, GitLab, Linux, Figma, VS Code</td></tr>
 </table>
 
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=lucasbissolotti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
-</p>
+## Beyond code
 
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/6C63FF/lucasbissolotti" alt="GitHub Chart" width="100%"/>
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer"/>
-</p>
+Bronze medal at IFOMAT, the IFSul Mathematics Olympiad. Away from work I film surfing with a drone, edit 4K video, experiment with AI image analysis and enjoy extreme sports.
