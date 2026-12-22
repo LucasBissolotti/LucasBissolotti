@@ -1,11 +1,80 @@
-### Hi, I'm Lucas
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=4000&pause=1000&color=6C63FF&center=true&vCenter=true&random=false&width=600&lines=Hi+%F0%9F%91%8B%2C+I'm+Lucas+Bissolotti;Full+Stack+Developer;Technology+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
+</h1>
 
-I build web apps and automations with TypeScript, React and n8n.
+<h3 align="center"> A passionate developer exploring new technologies and innovative solutions</h3>
 
-<p><a href="https://lucasbissolotti.github.io/agenda-zap/"><img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/card-booking.webp" width="33.2%" alt="Booking by chat: a resting dog above the line Marcado: quinta, 09:30"></a><a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/card-pix.webp" width="33.2%" alt="Pix reminders: the open amount, R$ 5.029,46"></a><a href="https://lucasbissolotti.github.io/pedidos-online-painel/?loja=lanches-modelo"><img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/card-orders.webp" width="33.2%" alt="Online ordering: a classic burger, R$ 22,00"></a></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=lucasbissolotti&label=Profile%20views&color=6C63FF&style=for-the-badge" alt="Profile views" />
+</p>
 
-Live demos in Portuguese, with fictional data: [Booking by chat](https://lucasbissolotti.github.io/agenda-zap/) · [Pix reminders](https://lucasbissolotti.github.io/regua-cobranca-pix/) · [Online ordering](https://lucasbissolotti.github.io/pedidos-online-painel/?loja=lanches-modelo)
+---
 
-Graduation project: [AGUIA](https://github.com/LucasBissolotti/aguiaplugin), an accessibility plugin for Moodle, built with Matheus Bordinhão.
+## 👨‍💻 About Me
 
-[LinkedIn](https://www.linkedin.com/in/lucas-bissolotti-069011272/) · [Email](mailto:lucasssbissolotti@gmail.com) · [Instagram](https://instagram.com/lucas_bissolotti)
+<img align="right" alt="Coding" width="300" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
+
+-  **Currently Learning:** System development, digital accessibility, Flask, databases, web applications, and **Artificial Intelligence**.
+
+-  **Working on:** Workflows using N8N MCP server.
+
+-  **Graduation Project:** Developing a **Digital Inclusion Platform for People with Disabilities**.
+
+-  **Side Projects:** Surf filming with drones, 4K video editing, and AI-powered image analysis.
+
+-  **Achievement:** Bronze medal at IFOMAT (IFSUL Mathematics Olympiad)!
+
+-  **Fun fact:** I'm passionate about technology, innovation, and extreme sports! 🏄‍♂️
+
+---
+
+## 📬 Connect with Me
+
+<p align="center">
+  <a href="mailto:lucasssbissolotti@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/lucas-bissolotti-069011272/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://instagram.com/lucas_bissolotti" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+</p>
+
+---
+
+## 🛠️ Languages & Tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nextjs,php,java,c,cpp,cs,html,css,bootstrap,nodejs,django,spring,dotnet,flask,mysql,postgres,supabase,firebase,azure,git,github,gitlab,linux,figma,vscode&perline=15" alt="Skills"/>
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<table align="center">
+  <tr>
+    <td>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucasbissolotti&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages"/>
+    </td>
+    <td>
+      <img src="https://github-readme-streak-stats-eight.vercel.app?user=lucasbissolotti&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6C63FF/lucasbissolotti" alt="GitHub Chart" width="100%"/>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=6C63FF&height=100&section=footer"/>
+</p>
