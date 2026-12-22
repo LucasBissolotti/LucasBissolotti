@@ -1,63 +1,71 @@
-# Lucas Bissolotti
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/cover-mobile.webp">
+  <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/cover.webp" width="100%" alt="Lucas Bissolotti, full stack developer. React and TypeScript; these days also automation with n8n and AI agents. Below, phone screens from three demos side by side: a booking chat on green, a payment reminder dashboard on blue and a burger shop menu on yellow.">
+</picture>
 
-**Full stack developer.** I build web applications with React and TypeScript, and these days I also work on automation and AI solutions with n8n and AI agents.
+<p align="center"><a href="mailto:lucasssbissolotti@gmail.com"><b>Email</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/lucas-bissolotti-069011272/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="https://instagram.com/lucas_bissolotti"><b>Instagram</b></a><br>Demos use fictional data and are not client work. Interfaces in Portuguese.</p>
 
-[Email](mailto:lucasssbissolotti@gmail.com) · [LinkedIn](https://www.linkedin.com/in/lucas-bissolotti-069011272/) · [Instagram](https://instagram.com/lucas_bissolotti)
+<a href="https://lucasbissolotti.github.io/agenda-zap/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce) and (max-width: 600px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/booking-mobile-still.webp">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/booking-still.webp">
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/booking-mobile.webp">
+    <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/booking.webp" width="100%" alt="Booking by chat, a demo with fictional data. Books, moves and cancels without time clashes, and hands over to a person when needed. Rule-based, no language model. A client asks in Portuguese for a vet visit for a pet called Bidu, picks the first time offered, and the appointment appears on the calendar on Thursday 12/03 at 09:30.">
+  </picture>
+</a>
+<p align="center"><a href="https://lucasbissolotti.github.io/agenda-zap/"><b>Open demo</b></a> · <a href="https://github.com/LucasBissolotti/agenda-zap">Code</a> · React, TypeScript, Zod</p>
 
-## Live demos
+<a href="https://lucasbissolotti.github.io/regua-cobranca-pix/">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/reminders-mobile.webp">
+    <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/reminders.webp" width="100%" alt="Pix reminders, a demo with fictional data. A spreadsheet goes in; today's queue comes out, each message with a code for Pix, Brazil's instant payment system. Same file again? Nothing is sent twice. Shows a queue entry 45 days overdue for R$ 1.234,56 and a QR code marked as a demonstration, not to be paid.">
+  </picture>
+</a>
+<p align="center"><a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><b>Open demo</b></a> · <a href="https://github.com/LucasBissolotti/regua-cobranca-pix">Code</a> · React, TypeScript, Vite</p>
 
-Three projects you can open and try. They are demonstrations with fictional data, not client work: nothing is really sent or charged, and the interfaces are in Portuguese. All are written in strict TypeScript, with unit, browser and accessibility tests that must pass before each deploy.
+<a href="https://lucasbissolotti.github.io/pedidos-online-painel/">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/ordering-mobile.webp">
+    <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/ordering.webp" width="100%" alt="Online ordering, a demo with fictional data. Customers order on their phones and the shop follows each order on a board. Installs like an app. Shows a burger being customized on a phone, next to an order ticket with two burgers from the shop's board.">
+  </picture>
+</a>
+<p align="center"><a href="https://lucasbissolotti.github.io/pedidos-online-painel/"><b>Open demo</b></a> · <a href="https://github.com/LucasBissolotti/pedidos-online-painel">Code</a> · Next.js, TypeScript, PostgreSQL</p>
 
-### Appointment booking by chat
+<a href="https://aguia-web.vercel.app/">
+  <picture>
+    <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/aguia-mobile.webp">
+    <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/aguia.webp" width="100%" alt="AGUIA, an accessibility plugin for Moodle, for people with visual impairments: contrast, color filters, text-to-speech, AI image descriptions. Graduation project, built with Matheus Bordinhão. Shows the plugin's accessibility menu, in Portuguese.">
+  </picture>
+</a>
+<p align="center"><a href="https://aguia-web.vercel.app/"><b>Try it</b></a> · <a href="https://github.com/LucasBissolotti/aguiaplugin">Code</a> · PHP, JavaScript</p>
 
-Books, reschedules, cancels and confirms appointments without time conflicts, and passes the chat to a person when asked, when it recognizes an urgent message or after failing twice in a row. It is rule-based, with no language model, and the page includes a 58-conversation test that also lists what it gets wrong.
+<details>
+<summary><b>What is inside each one</b></summary>
 
-<p align="center">
-  <a href="https://lucasbissolotti.github.io/agenda-zap/"><img src="https://raw.githubusercontent.com/LucasBissolotti/agenda-zap/main/docs/atendimento.png" width="74%" alt="Booking demo on a computer: the chat, the week's appointment book and a log of the actions taken"></a>
-  <a href="https://lucasbissolotti.github.io/agenda-zap/"><img src="https://raw.githubusercontent.com/LucasBissolotti/agenda-zap/main/docs/celular.png" width="21.7%" alt="Booking demo on a phone: a conversation handed to a person after an urgent message"></a>
-</p>
+- **Booking by chat.** The demo page includes a test with 58 conversations that also lists what the attendant gets wrong. It hands the chat to a person when asked, when it recognizes an urgent message or after two failures in a row.
+- **Pix reminders.** Every notice is recorded before it goes out. Importing a statement file marks off who has paid.
+- **Online ordering.** The demo keeps its data in your browser. The PostgreSQL row-level security rules are tested separately, and 200 random orders check that the TypeScript and SQL price calculations agree.
+- **AGUIA.** Also has text size and spacing controls, a reading guide and a content magnifier. Image descriptions use Gemini.
 
-**[Open demo](https://lucasbissolotti.github.io/agenda-zap/)** · [Code](https://github.com/LucasBissolotti/agenda-zap) · React, TypeScript, Zod
+Nothing is really sent or charged in the demos. All three are written in strict TypeScript, with unit, browser and accessibility tests that must pass before each deploy.
 
-### Pix payment reminders from a spreadsheet
+</details>
 
-Import a CSV file and get today's reminder queue, each message with its payment code for Pix, Brazil's instant payment system. Every notice is recorded before it goes out, so importing the same file again does not send it twice, and a statement file marks off who has paid.
+<p align="center"><b>TypeScript, React, Next.js, Node.js and PostgreSQL</b>, plus n8n and AI agents for automation.</p>
 
-<p align="center">
-  <a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><img src="https://raw.githubusercontent.com/LucasBissolotti/regua-cobranca-pix/main/docs/fila.png" width="74%" alt="Today's reminder queue with days overdue and amounts, next to a message preview with its Pix QR code"></a>
-  <a href="https://lucasbissolotti.github.io/regua-cobranca-pix/"><img src="https://raw.githubusercontent.com/LucasBissolotti/regua-cobranca-pix/main/docs/celular.png" width="23.4%" alt="Dashboard on a phone: the open amount split into overdue and upcoming"></a>
-</p>
+<details>
+<summary><b>All languages and tools</b></summary>
 
-**[Open demo](https://lucasbissolotti.github.io/regua-cobranca-pix/)** · [Code](https://github.com/LucasBissolotti/regua-cobranca-pix) · React, TypeScript, Vite
+- **Languages:** TypeScript, JavaScript, Python, PHP, Java, C#, C, C++, HTML, CSS
+- **Web:** React, Next.js, Node.js, Django, Flask, Spring, .NET, Bootstrap
+- **Data and cloud:** PostgreSQL, MySQL, Firebase, Azure
+- **Automation and AI:** n8n, AI agents
+- **Testing and delivery:** Vitest, Playwright, GitHub Actions
+- **Tools:** Git, GitHub, GitLab, Linux, Figma, VS Code
 
-### Online ordering with an admin panel
+</details>
 
-An installable PWA: customers order from a menu on their phone, and the shop gets an order board, product management and a sales report. The demo keeps data in your browser. The PostgreSQL row-level security rules are tested separately, and a test with 200 random orders checks that the TypeScript and SQL price calculations agree.
-
-<p align="center">
-  <a href="https://lucasbissolotti.github.io/pedidos-online-painel/"><img src="https://raw.githubusercontent.com/LucasBissolotti/pedidos-online-painel/main/docs/painel.png" width="74%" alt="Order board with columns for new, in preparation, ready, delivered and canceled orders"></a>
-  <a href="https://lucasbissolotti.github.io/pedidos-online-painel/"><img src="https://raw.githubusercontent.com/LucasBissolotti/pedidos-online-painel/main/docs/celular.png" width="23.1%" alt="A customer on a phone choosing how a burger is cooked and which extras to add"></a>
-</p>
-
-**[Open demo](https://lucasbissolotti.github.io/pedidos-online-painel/)** · [Code](https://github.com/LucasBissolotti/pedidos-online-painel) · Next.js, TypeScript, PostgreSQL
-
-## Graduation project
-
-**AGUIA** is an accessibility plugin for Moodle aimed at people with visual impairments, built with Matheus Bordinhão. It adds font and contrast controls, color-blindness filters, text-to-speech, a magnifier and AI image descriptions.
-
-**[Try it](https://aguia-web.vercel.app/)** · [Code](https://github.com/LucasBissolotti/aguiaplugin) · PHP, JavaScript
-
-## Languages and tools
-
-<table>
-<tr><td><b>Languages</b></td><td>TypeScript, JavaScript, Python, PHP, Java, C#, C, C++, HTML, CSS</td></tr>
-<tr><td><b>Web</b></td><td>React, Next.js, Node.js, Django, Flask, Spring, .NET, Bootstrap</td></tr>
-<tr><td><b>Data and cloud</b></td><td>PostgreSQL, MySQL, Firebase, Azure</td></tr>
-<tr><td><b>Automation and AI</b></td><td>n8n, AI agents</td></tr>
-<tr><td><b>Testing and delivery</b></td><td>Vitest, Playwright, GitHub Actions</td></tr>
-<tr><td><b>Tools</b></td><td>Git, GitHub, GitLab, Linux, Figma, VS Code</td></tr>
-</table>
-
-## Beyond code
-
-Bronze medal at IFOMAT, the IFSul Mathematics Olympiad. Away from work I film surfing with a drone, edit 4K video, experiment with AI image analysis and enjoy extreme sports.
+<picture>
+  <source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/about-mobile.webp">
+  <img src="https://raw.githubusercontent.com/LucasBissolotti/LucasBissolotti/main/assets/about.webp" width="100%" alt="Surf, filmed from a drone. Away from work I also edit 4K video, experiment with AI image analysis and enjoy extreme sports. Bronze medal at IFOMAT, the IFSul Mathematics Olympiad.">
+</picture>
